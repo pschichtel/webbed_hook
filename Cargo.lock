@@ -1184,9 +1184,9 @@ checksum = "a6cb138bb79a146c1bd460005623e142ef0181e3d0219cb493e02f7d08a35695"
 
 [[package]]
 name = "iso8601"
-version = "0.6.11"
+version = "0.6.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "24c8c1a3ce112da400044896e1ac4d4aa69e792979e7c9163b3b14d72f8d07da"
+checksum = "cb7ac7e67a4489ad1a99633fb9f0a950040f303cd7792c3e9135551f4bbfaa0c"
 dependencies = [
  "chrono",
  "nom",
